@@ -22,7 +22,7 @@ Everything under `[Main]` will include active mods you'll want loaded in the gam
 
 `ActiveMod` is how you will list each mod you want active in the game. The value starts from `0`, and ascends per `1` value with each added mod. 
 
-Ex:
+Example:
 
 `ActiveMod0="modexample1"`
 
@@ -32,7 +32,7 @@ Ex:
 
 Moving on, everything under `[Mods]` will list the exact directory of each mod's `mod.ini` file, which should be included with every mod you download for the game. You'll want to make sure the names used here in the list match the name used in `ActiveMod`. 
 
-For example:
+Example:
 
 `ActiveMod0="examplemod1"`
 
